@@ -1,0 +1,12 @@
+{
+  "name": "sylvester-portfolio",
+  "version": "1.0.0",
+  "description": "Sylvester Gard - Data Analyst Portfolio",
+  "scripts": {
+    "dev": "npx -y serve -l 3000 .",
+    "start": "npx -y serve -l 3000 ."
+  },
+  "keywords": [],
+  "author": "Sylvester Gard",
+  "license": "ISC"
+}
